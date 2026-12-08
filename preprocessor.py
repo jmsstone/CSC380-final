@@ -17,6 +17,7 @@
 
 # If you think of anything else to add put it here this is just what i got off of reading those
 # evil ass comments:
+# 😈
 # Addition 1: 
 # Addition 2:
 
@@ -27,7 +28,6 @@
 # younger women enters the picture, it’s time for impulse control because I’m going to want that.",sexist,train
 
 
-import nltk
 import csv
 from nltk.tokenize import word_tokenize
 
